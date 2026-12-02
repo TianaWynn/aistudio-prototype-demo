@@ -1,0 +1,6 @@
+{
+  "name": "产品规格管理",
+  "description": "跨境电商ERP多变体产品规格与物流属性管理系统",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
